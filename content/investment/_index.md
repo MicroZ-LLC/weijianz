@@ -9,12 +9,12 @@ showReadingTime: false
 
 | Ticker / Asset | Price | Day Change | % of Portfolio |
 |----------------|-------|------------|---------------|
-| TLT | $80.91 | 🔴 ▼ 0.09% | — |
-| MSFT | $458.73 | 🟢 ▲ 0.02% | — |
-| AMZN | $257.83 | 🔴 ▼ 0.10% | — |
-| GOOG | $277.45 | 🔴 ▼ 1.26% | — |
-| SNDK | $93.95 | 🔴 ▼ 1.26% | — |
-| VOO | $664.25 | 🔴 ▼ 0.72% | — |
+| TLT | $81.55 | 🔴 ▼ 0.12% | — |
+| MSFT | $441.60 | 🟢 ▲ 0.36% | — |
+| AMZN | $249.89 | 🟢 ▲ 0.18% | — |
+| GOOG | $268.34 | 🟢 ▲ 0.79% | — |
+| SNDK | $85.43 | 🟢 ▲ 1.25% | — |
+| VOO | $646.73 | 🟢 ▲ 0.11% | — |
 | Pokémon TCG Cards | — | — | — |
 
-*Last updated: 2026-12-10 14:57 UTC · Auto-refreshed by GitHub Actions*
+*Last updated: 2026-12-11 10:49 UTC · Auto-refreshed by GitHub Actions*
